@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Krillion Puffer Party</title>
+<meta name="description" content="A party quiz game starring puffer fish. Load your own study questions, play against bots or with friends.">
+<meta name="theme-color" content="#0b6e99">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%A1%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<header class="top">
+  <button class="brand" id="homeBtn" aria-label="Go to home"><span class="brand-fish" aria-hidden="true">🐡</span> Krillion Puffer Party</button>
+  <button class="btn small ghost" id="settingsBtn" aria-haspopup="dialog">⚙️ Settings</button>
+</header>
+<main id="app" tabindex="-1"></main>
+
+<dialog id="settings" aria-labelledby="setTitle">
+  <form method="dialog" class="dlg">
+    <h2 id="setTitle">Settings</h2>
+    <div class="row"><span>Text size</span>
+      <span class="seg" id="fsSeg">
+        <button type="button" data-fs="1">A</button><button type="button" data-fs="1.2">A+</button><button type="button" data-fs="1.4">A++</button>
+      </span></div>
+    <label class="row"><span>Font</span>
+      <select id="fontSel"><option value="lexend">Lexend (easy reading)</option><option value="system">Plain system font</option></select></label>
+    <label class="row"><span>High contrast</span><input type="checkbox" id="contrastChk"></label>
+    <label class="row"><span>Calm mode (no moving things)</span><input type="checkbox" id="calmChk"></label>
+    <label class="row"><span>Read questions aloud 🔊</span><input type="checkbox" id="readChk"></label>
+    <label class="row"><span>Sounds</span><input type="checkbox" id="soundChk"></label>
+    <div class="row end"><button class="btn primary">Done</button></div>
+  </form>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="vendor/peerjs.min.js"></script>
+<script src="js/parse.js"></script>
+<script src="js/game.js"></script>
+<script src="js/net.js"></script>
+<script src="js/sample.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

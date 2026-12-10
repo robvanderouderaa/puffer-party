@@ -1,0 +1,118 @@
+[
+  {
+    "q": "What do pufferfish do when they feel threatened?",
+    "type": "mc",
+    "options": [
+      "Change colour",
+      "Puff up with water",
+      "Dig into the sand",
+      "Glow in the dark"
+    ],
+    "correct": 1,
+    "explain": "They swallow water (or air) and become a spiky ball."
+  },
+  {
+    "q": "What do puffer fish contain that is deadly to many predators?",
+    "type": "mc",
+    "options": [
+      "Venom spines",
+      "Acid",
+      "Tetrodotoxin",
+      "Ink"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Krill are small ... that whales eat.",
+    "type": "mc",
+    "options": [
+      "fish",
+      "crustaceans",
+      "jellyfish",
+      "worms"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which animal is the biggest eater of krill?",
+    "type": "mc",
+    "options": [
+      "Great white shark",
+      "Blue whale",
+      "Dolphin",
+      "Seahorse"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the chemical formula of water?",
+    "type": "sa",
+    "answers": [
+      "H2O"
+    ],
+    "explain": "Two hydrogen atoms, one oxygen atom."
+  },
+  {
+    "q": "Which planet is known as the Red Planet?",
+    "type": "sa",
+    "answers": [
+      "Mars"
+    ]
+  },
+  {
+    "q": "What is the capital of the Netherlands? (hint: not The Hague)",
+    "type": "sa",
+    "answers": [
+      "Amsterdam"
+    ]
+  },
+  {
+    "q": "How many legs does an octopus have?",
+    "type": "mc",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What organelle is called the powerhouse of the cell?",
+    "type": "sa",
+    "answers": [
+      "mitochondria",
+      "mitochondrion",
+      "the mitochondria"
+    ]
+  },
+  {
+    "q": "What gas do plants absorb from the air for photosynthesis?",
+    "type": "mc",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide",
+      "Hydrogen"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "In computing, what does \"CPU\" stand for?",
+    "type": "sa",
+    "answers": [
+      "central processing unit"
+    ]
+  },
+  {
+    "q": "Which ocean is the largest?",
+    "type": "mc",
+    "options": [
+      "Atlantic",
+      "Indian",
+      "Pacific",
+      "Arctic"
+    ],
+    "correct": 2
+  }
+]
