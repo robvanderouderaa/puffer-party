@@ -153,7 +153,8 @@
       onError(e) { toast('Network problem: ' + (e.type || e.message || e), 6000); }
     });
   }
-  function lobbyInfo() { return { questions: bank.filter(P.valid).length, rounds: cfg.rounds, time: cfg.time, bots: cfg.bots.length }; }
+  function botCount(humans) { return Math.min(5, cfg.fillTo > 0 ? Math.max(cfg.bots.length, cfg.fillTo - humans) : cfg.bots.length); }
+  function lobbyInfo() { return { questions: bank.filter(P.valid).length, rounds: cfg.rounds, time: cfg.time, bots: botCount(S.lobby.length) }; }
   function sendLobby() { if (S.net && !S.game) S.net.broadcast({ t: 'lobby', players: S.lobby, code: S.code, info: lobbyInfo() }); }
   function hostMsg(connId, m) {
     if (!m || typeof m !== 'object') return;
@@ -260,9 +261,7 @@
     const good = bank.filter(P.valid);
     if (!good.length) { toast('Add some questions first!'); S.edit = null; return setView('editor'); }
     const humans = S.role === 'host' ? S.lobby.slice() : [{ id: 'me', name: myName(), emoji: cfg.emoji }];
-    let nb = cfg.bots.length;
-    if (S.role === 'host' && cfg.fillTo > 0) nb = Math.max(nb, cfg.fillTo - humans.length);
-    nb = Math.min(5, nb);
+    const nb = S.role === 'host' ? botCount(humans.length) : Math.min(5, cfg.bots.length);
     const bots = [];
     for (let i = 0; i < nb; i++) bots.push({ skill: (cfg.bots[i] || cfg.bots[cfg.bots.length - 1] || { skill: 3 }).skill });
     if (!bots.length && humans.length < 2) { cfg.bots.push({ skill: 3 }); saveCfg(); bots.push({ skill: 3 }); toast('Added a bot so you are not alone 🐠'); }
