@@ -40,10 +40,8 @@ Multiplayer needs internet for the free PeerJS signalling broker; game data itse
    git remote add origin git@github.com:YOURNAME/puffer-party.git
    git push -u origin main
    ```
-3. GitHub → repo **Settings → Pages → Source: GitHub Actions**. The included workflow (`.github/workflows/pages.yml`) runs the tests and deploys on every push to `main`.
+3. GitHub → repo **Settings → Pages → Deploy from a branch** → `main` / `/ (root)` (`.nojekyll` is included).
 4. Site appears at `https://YOURNAME.github.io/puffer-party/` (first deploy ~1 min). Share `…/#join=CODE` links to invite friends.
-
-*No Actions?* Settings → Pages → "Deploy from a branch" → `main` / `/ (root)` also works (`.nojekyll` is included).
 
 ## Layout
 `index.html` · `css/style.css` · `js/parse.js` (import/export, answer matching) · `js/game.js` (host-authoritative engine + bots) · `js/net.js` (PeerJS) · `js/app.js` (UI, editor) · `vendor/peerjs.min.js` (v1.5.4, MIT) · `fonts/` (Lexend, OFL).
